@@ -1,0 +1,41 @@
+# Entornos virtuales Python
+.venv/
+venv/
+backend/.venv/
+
+# Caché y artefactos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Node.js / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+*.tsbuildinfo
+
+# Variables de entorno locales
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Bases de datos locales SQLite
+*.db
+*.sqlite
+*.sqlite3
+backend/instance/
+
+# Logs y editores
+*.log
+logs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
